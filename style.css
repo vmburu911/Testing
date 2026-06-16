@@ -1,0 +1,43 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-size:40px
+}
+
+.box-one{
+    background-color:#EB5757;
+    padding:10px;
+    width:100px;
+    border:20px solid #9851E0;
+    margin:100px;
+}   
+.box-two{
+    background-color:#2D9CDB;
+    border: 0 solid #27ae60;
+    padding:10px;
+    width:100px;
+    border:30px solid #9851E0;
+    margin:100px;
+    
+}
+.box-1{
+    box-sizing:content-box;
+    width:700px;
+    height: 300px;
+    padding:50px;
+    background-color:#EB5757;
+    border: black solid 20px;
+    margin-bottom:30px;
+
+}
+.box-2{
+    box-sizing:border-box;
+    width:700px;
+    height: 300px;
+    background-color:#2D9CDB;
+    border: black solid 20px;
+}
+
+
+
